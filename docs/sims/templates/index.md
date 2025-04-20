@@ -9,7 +9,7 @@ hide:
   style="overflow: hidden;"></iframe>
 
 ```html
-<iframe src="./main.html" width="600px" height="450px" scrolling="no"
+<iframe src="https://dmccreary.github.io/deep-learning-course/sims/NAM/main.html" width="600px" height="450px" scrolling="no"
   style="overflow: hidden;"></iframe>
 ```
 
