@@ -226,7 +226,7 @@ function draw() {
   textSize(defaultTextSize);
   textAlign(LEFT, CENTER);
   text('Window Position: ' + windowPosition, 10, drawHeight + 18);
-  text('Filter Type:', 10, drawHeight + 48);
+  text('Filter Type:', 80, drawHeight + 48);
   
   // Animate the sliding window if running
   if (isRunning && millis() - lastMoveTime > animationSpeed) {
