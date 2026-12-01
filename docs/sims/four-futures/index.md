@@ -1,4 +1,8 @@
-
+---
+image: sims/four-futures/four-futures.png
+social:
+  cards: false
+---
 
 # Four AI Futures MicroSim
 

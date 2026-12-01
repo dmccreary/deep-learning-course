@@ -61,8 +61,13 @@ nav:
     - Text to Image: stories/text-to-image-models/index.md
     - Meta's Llama: stories/meta-llama/index.md
     - DeepSeek R1: stories/deepseek-r1/index.md
+  - Learning Graph:
+    - Book Metrics: learning-graph/book-metrics.md
+    - Chapter Metrics: learning-graph/chapter-metrics.md
   - Checklist: checklist.md
   - Glossary: glossary.md
+  - Appendix:
+    - Predictive Coding Transcript: appendix/predictive-coding-trasncript.md
   - How We Built This Site: how-we-built-this-site.md
   - Feedback: feedback.md
   - License: license.md
@@ -73,6 +78,8 @@ nav:
 
 theme:
   name: material
+  variant: classic
+  custom_dir: overrides
   logo: img/logo.png
   favicon: img/favicon.ico
   palette:
@@ -93,6 +100,12 @@ theme:
 plugins:
   - search
   - social
+hooks:
+  - hooks/mkdocs_serve_warning.py
+exclude_docs: |
+  **/TODO.md
+  **/*image-prompt*.md
+  **/*cover-prompt*.md
 markdown_extensions:
   - admonition
   - attr_list
